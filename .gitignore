@@ -1,0 +1,130 @@
+# Marketing Attribution Bot - .gitignore
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+jspm_packages/
+
+# Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+config/secrets.json
+secrets/
+
+# Database
+backend/data/
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Build & Production
+# React build
+frontend/build/
+frontend/dist/
+build/
+dist/
+
+# Node.js build
+backend/build/
+backend/dist/
+
+# Logs & Debugging
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+debug.log
+error.log
+access.log
+
+# Runtime & Process Files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing & Coverage
+coverage/
+*.lcov
+.nyc_output
+test-results/
+.jest/
+
+# Cache & Temporary
+.npm
+.yarn-integrity
+.cache/
+.parcel-cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Package Managers
+*.tgz
+*.tar.gz
+.pnp
+.pnp.js
+
+# Process Managers
+.pm2/
+ecosystem.config.js
+
+# Backup & Archive
+*.backup
+*.bak
+*.old
+*.orig
+*.rej
+
+# Development Tools
+.eslintcache
+.stylelintcache
+.sass-cache/
+
+# Deployment & CI/CD
+.vercel
+.netlify/
+.serverless/
+
+# Documentation Builds
+docs/build/
+site/

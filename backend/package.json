@@ -1,0 +1,34 @@
+{
+  "name": "marketing-attribution-bot",
+  "version": "1.0.0",
+  "description": "Sistema de atribución de marketing digital con bot de Telegram y panel administrativo",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "panel": "cd panel && npm start",
+    "panel-dev": "cd panel && BROWSER=none npm start",
+    "test": "node test-system.js",
+    "simulate": "node simulate-users.js",
+    "clean:fake": "node clean-db.js fake",
+    "clean:all": "node clean-db.js all",
+    "clean:codes": "node clean-db.js codes",
+    "clean:reset": "node clean-db.js reset",
+    "build": "cd panel && npm run build"
+  },
+  "keywords": ["telegram", "bot", "marketing", "attribution", "meta", "facebook"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.15.6",
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

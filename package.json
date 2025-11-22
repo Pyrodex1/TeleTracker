@@ -1,0 +1,41 @@
+ {
+  "name": "marketing-attribution-bot",
+  "version": "1.0.0",
+  "description": "Sistema completo de atribución de marketing digital con bot de Telegram y panel administrativo React",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "frontend-dev": "cd frontend && BROWSER=none npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test",
+    "simulate": "cd backend && node simulate-users.js",
+    "clean:fake": "cd backend && node clean-db.js fake",
+    "clean:all": "cd backend && node clean-db.js all",
+    "clean:codes": "cd backend && node clean-db.js codes",
+    "clean:reset": "cd backend && node clean-db.js reset",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "postinstall": "npm run install:all"
+  },
+  "keywords": [
+    "telegram",
+    "bot", 
+    "marketing",
+    "attribution",
+    "meta",
+    "facebook",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/marketing-attribution-bot.git"
+  }
+}
